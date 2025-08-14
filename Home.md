@@ -35,10 +35,16 @@ auto_hide = true
 # You don't actually want this, idk why did I add this
 chaos_mode = false
 
+# Anchor of the dock panel
+dock_position = "bottom"
+
 # List of application class names that should never appear in the dock
 ignore_applications = [
     "rofi"
 ]
+
+# Which icons to use for specified class names
+override_app_icons = { "thunar" = "system-file-manager" }
 
 # List of application class names that should always appear in the dock
 pinned_applications = [
@@ -70,8 +76,9 @@ hydock {
     color: #cdd6f4;
     font-family: "Noto Sans";
     font-size: 16px;
-    margin-bottom: 8px;
+    margin: 8px;
     min-height: 58px;
+    min-width: 58px;
 }
 
 /* Dock style */
@@ -86,6 +93,7 @@ hydock {
 #app-icon {
     border-radius: 8px;
     padding: 4px 8px;
+    min-height: 40px;
     transition: background-color 0.25s ease;
 }
 
@@ -98,6 +106,7 @@ hydock {
 #app-launcher {
     border-radius: 8px;
     padding: 4px 8px;
+    min-height: 40px;
     transition: background-color 0.25s ease;
 }
 
@@ -108,7 +117,7 @@ hydock {
 
 /* Application dots box style */
 #app-dots-box {
-    margin-top: 2px;
+    margin: 1px;
 }
 
 /* Application dot style */
